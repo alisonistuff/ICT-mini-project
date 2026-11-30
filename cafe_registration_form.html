@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sir Brews-A-Lot Booking Form</title>
+ 
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #f2f0eb;
+        }
+       
+         header{
+            background-color: white;
+            color: black;
+            display: flex;
+            padding: 10px 50px;
+            height: 100px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+        }
+        header img{
+            width: 75px;
+            height: 75px;
+            border-radius: 50%;
+        }
+        header h1{
+            margin-left: 15px;
+                font-size: 28px;}
+
+          nav{
+            margin-left: auto;
+        }
+        nav a{
+            color: black;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 15px;
+        }
+        nav a:hover{
+                color: #c58b50;}
+
+        form {
+            background: rgb(71, 52, 42);
+            border: 5px dotted rgb(192, 154, 122);
+            width: 500px;
+            height: 600px;
+            padding: 20px;
+            margin: auto;
+
+        }
+ 
+        h1 {
+            text-align: center;
+            color: rgb(71, 52, 42);
+        }
+ 
+        .button {
+            text-align: center;
+        }
+        label{
+            color: rgb(192, 154, 122);
+        }
+         footer{
+            background-color: rgba(152, 103, 60, 0.74);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+ 
+<body>
+   <header>
+ 
+        <img src="images/logo.jpg" alt="Logo">
+ 
+        <h1>Sir Brews-A-Lot</h1>
+ 
+        <nav>
+            <b>
+            <a href="index.html">HOME</a>
+            <a href="menuforcafe.html">MENU</a>
+            <a href="cafe_registration_form.html">BOOKING</a>
+            <a href="aboutus.html">ABOUT US</a>
+            </b>
+        </nav>
+   </header>
+
+    <p> 
+        <h1>Booking Form</h1>
+ 
+    <form action="" method="">
+ 
+        <label for="name">Host's Name:</label><br>
+        <input type="name" id="name" name="name" required placeholder="Enter Your Name
+        "><br><br>
+
+        <label for="ph.no">Contact Number:</label><br>
+        <input type="text" id="contact.no." name="ph.no."><br><br>
+       
+ 
+        <label for="date">Preferred Booking Date:</label><br>
+        <input type="date" id="date" name="date"><br><br>
+ 
+        <label for="time">Preferred Booking Time:</label><br>
+        <input type="time" id="time" name="time"><br><br>
+ 
+        <label for="people">Number Of Atendees:</label><br>
+        <input type="number" id="people" name="atendees" min="5" max="50" step="1" ><br><br>
+
+        <label for="event">Event:</label>
+            <select name="event" id="event">
+            <option value="work">Work Event</option>
+            <option value="birthday">Birthday Celebration</option>
+            <option value="friendgathering">Friends Gathering</option>
+            <option value="community">Community Get-together</option>
+            <option value="general">General</option>
+            <option value="Other">Other</option>
+            <br><br>
+            <input type="text" id="other" name="other" placeholder="Please specify if other">
+
+        </select><br><br>
+       
+        <label for="comments">Additional Comments/Requests</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"
+            placeholder="Write your comments here..."></textarea><br><br>
+ 
+        <div class="button">
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </div>
+    </p>
+   
+ 
+    </form>
+ <footer>
+        <p>&copy;2026 Sir Brews-A-Lot. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
